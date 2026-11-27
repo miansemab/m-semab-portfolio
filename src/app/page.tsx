@@ -247,7 +247,7 @@ export default function Home() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 className="profile-image"
-                src="/images/semab.jpg"
+                src="/images/m.semab.jpg"
                 alt="M. Semab — Computer Science student"
                 fetchPriority="high"
               />
